@@ -1,0 +1,33 @@
+# Core
+python-dotenv==1.0.1
+pydantic==2.9.2
+
+# Agent orchestration
+langgraph==0.2.45
+langchain==0.3.7
+langchain-community==0.3.5
+langchain-core==0.3.15
+langchain-ollama==0.2.0
+langchain-groq==0.2.1
+langchain-text-splitters==0.3.2
+
+# Vector DB & embeddings
+chromadb==0.5.23
+sentence-transformers==3.2.1
+rank-bm25==0.2.2
+
+# Document parsing
+pymupdf==1.24.12
+python-docx==1.1.2
+python-pptx==1.0.2
+openpyxl==3.1.5
+
+# Utilities
+tiktoken==0.8.0
+numpy==1.26.4
+
+# UI
+gradio==5.6.0
+
+# Caching
+diskcache==5.6.3
